@@ -1,0 +1,6 @@
+# WordPress configuration
+
+
+
+
+
